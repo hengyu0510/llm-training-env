@@ -1,0 +1,171 @@
+{
+  "scope": "Skill delivery and CPU control-plane regression. No cluster acceptance granted.",
+  "timestamp": "2026-12-06T09:45:56.021974+00:00",
+  "command": "LLM_WHEEL_TEST_PYTHON=\"$TRAINING_BUILDER_PYTHON\" PYTHONPATH=\"$SYSTEM_PIP_WHEEL\" bash tests/test_scripts.sh",
+  "suite": {
+    "exit_code": 0,
+    "total": 60,
+    "passed": 59,
+    "failed": 0,
+    "skipped": 1,
+    "seconds": 10.488,
+    "test_names": [
+      "test_config.ConfigTests.test_network_conflict",
+      "test_config.ConfigTests.test_placeholder_and_layout",
+      "test_config.ConfigTests.test_precedence",
+      "test_config.ConfigTests.test_reject_schema_credentials_duplicates",
+      "test_cuda_wheel.CUDAWheel.test_compile_archive_and_record_verified_lock",
+      "test_failures.FailureTests.test_attached_image_runtime_difference_and_missing_report",
+      "test_failures.FailureTests.test_diagnosis_avoids_leaking_log_contents",
+      "test_failures.FailureTests.test_dmabuf_does_not_need_peermem",
+      "test_failures.FailureTests.test_driver_count_storage_membership",
+      "test_failures.FailureTests.test_minimum_resource_budgets_and_cgroup",
+      "test_failures.FailureTests.test_node_import_rejects_secret_before_output",
+      "test_failures.FailureTests.test_selected_active_rails_and_per_link_rates",
+      "test_failures.FailureTests.test_tcp_speed_units_and_clock_diagnostics",
+      "test_failures.FailureTests.test_unavailable_ecc_and_nonzero_hardware_error",
+      "test_failures.FailureTests.test_unsupported_review",
+      "test_failures.FailureTests.test_unvalidated_never_launches",
+      "test_failures.FailureTests.test_uuid_tcp_without_rdma",
+      "test_failures.FailureTests.test_wrong_link_and_missing_device",
+      "test_fingerprint.ReproTests.test_diff_classification",
+      "test_fingerprint.ReproTests.test_external_argv_secret",
+      "test_fingerprint.ReproTests.test_git_staged_unstaged_untracked_metadata_and_archive",
+      "test_fingerprint.ReproTests.test_stability_and_revalidation",
+      "test_gate_roundtrip.GateRoundTrip.test_serialized_success_then_required_failures",
+      "test_image.ImmutableBuild.test_archived_oci_content_is_hashed",
+      "test_image.ImmutableBuild.test_manifest_credentials",
+      "test_image.ImmutableBuild.test_missing_digest_or_lock",
+      "test_image.ImmutableBuild.test_protected_pin_conflicts",
+      "test_image.ImmutableBuild.test_real_offline_protected_install",
+      "test_image.ImmutableBuild.test_reviews_and_build_inputs_are_stage_specific",
+      "test_jit_policy.JITPolicy.test_denied_profile_outside_project",
+      "test_jit_policy.JITPolicy.test_forbidden_compiler_and_unwritable_paths",
+      "test_jit_policy.JITPolicy.test_postwarm_shape_scope",
+      "test_jit_policy.JITPolicy.test_warm_once_then_private_rank_caches",
+      "test_jit_policy.JITPolicy.test_worker_entrypoint_honors_argv_and_rejects_compiler",
+      "test_launch_workflow.WorkflowTests.test_cancelled_run_writes_metadata",
+      "test_launch_workflow.WorkflowTests.test_four_scheduler_public_plans",
+      "test_launch_workflow.WorkflowTests.test_kubernetes_deadline_and_cancellation",
+      "test_launch_workflow.WorkflowTests.test_ssh_disconnect_cancels_even_without_live_clients",
+      "test_preflight.PreflightTests.test_cross_node_transport_is_data_path",
+      "test_preflight.PreflightTests.test_edited_resolved_or_source_is_rejected",
+      "test_preflight.PreflightTests.test_gate_requires_live_scoped_evidence",
+      "test_preflight.PreflightTests.test_missing_proof_never_launches",
+      "test_preflight.PreflightTests.test_rank_json_without_launcher_is_rejected",
+      "test_preflight.PreflightTests.test_real_file_binding_survives_json_and_detects_git_edits",
+      "test_preflight.PreflightTests.test_runtime_requires_matching_driver_and_architecture",
+      "test_preflight.PreflightTests.test_scope_is_total",
+      "test_preflight.PreflightTests.test_storage_ring_one_file_and_read_per_node",
+      "test_preflight.PreflightTests.test_two_node_collective_uses_all_rank_routes",
+      "test_preflight.PreflightTests.test_worker_failures",
+      "test_render.LaunchTests.test_hca_filters_ports_and_tcp",
+      "test_render.LaunchTests.test_kubernetes_manifest_and_crd",
+      "test_render.LaunchTests.test_launcher_child_failure_preserves_codes",
+      "test_render.LaunchTests.test_manifest_follows_target_and_rejects_drift",
+      "test_render.LaunchTests.test_port_conflict_and_shared_retry",
+      "test_render.LaunchTests.test_render_wrapper_dry_plan_argv_and_help",
+      "test_render.LaunchTests.test_scope_permission_and_production_gate",
+      "test_render.LaunchTests.test_secret_does_not_enter_templates_or_plan",
+      "test_render.LaunchTests.test_simulated_port_conflict",
+      "test_render.LaunchTests.test_slurm_single_owner_and_plugin",
+      "test_render.LaunchTests.test_task_layout_starts_one_process_owner"
+    ],
+    "skips": [
+      {
+        "test": "test_render.LaunchTests.test_port_conflict_and_shared_retry",
+        "reason": "sandbox disallows IP sockets; see simulated conflict test"
+      }
+    ]
+  },
+  "control_environment": {
+    "python": "3.10.12",
+    "PyYAML": "5.4.1",
+    "jsonschema": "3.2.0",
+    "docker": "Docker version 29.10.0, build fdd4b8e",
+    "uv": "uv 0.12.13 (x86_64-unknown-linux-gnu)",
+    "shellcheck": null,
+    "hadolint": null
+  },
+  "verified_wheel_build": {
+    "cuda_version": "12.8",
+    "pytorch_version": "2.11.0+cu130",
+    "compiler_version": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+    "python_abi": "cpython-310-x86_64-linux-gnu"
+  },
+  "uv_lock": {
+    "check": "uv lock --check --offline --no-python-downloads --project assets",
+    "exit_code": 0,
+    "sha256": "3b6133f747ed86d064424d24ff5e73f4689c3352b19e9131b0cfa6c92e8b3a3c"
+  },
+  "host_inspect": {
+    "hostname": "n01",
+    "cpus_available": 192,
+    "sysfs_rdma_ports": 9,
+    "accessible_verbs_devices": 0,
+    "nvidia_smi_exit_code": 9,
+    "torch_visible_devices": 0,
+    "cuda_init_error": "RuntimeError: No CUDA GPUs are available",
+    "docker_server_exit_code": 1,
+    "docker_server_error": "permission denied connecting to /var/run/docker.sock"
+  },
+  "native_draft": {
+    "level": "L5",
+    "dry_run": true,
+    "readiness": "UNCONFIGURED",
+    "exit_code": 3,
+    "checks": {
+      "L0.skill": "PASS",
+      "L0.schema": "PASS",
+      "L0.source": "PASS",
+      "L0.render": "PASS",
+      "L0.inputs": "NOT_RUN",
+      "cluster": "NOT_RUN",
+      "L1.cuda": "NOT_RUN",
+      "L4.smoke": "NOT_RUN",
+      "L5.target": "NOT_RUN"
+    },
+    "inputs": {
+      "build_required_inputs": [
+        "base_image",
+        "base_image_digest",
+        "gpu_architecture",
+        "container_cuda_version",
+        "driver_version",
+        "uv_version",
+        "uv_wheel_sha256",
+        "python_version"
+      ],
+      "conflicts": [],
+      "missing_local_artifacts": {
+        "compatibility_review": "/shared/env/compatibility.json",
+        "heavy_deps_lock_path": "/shared/env/heavy-deps.lock",
+        "uv_lock_path": "/shared/env/uv.lock",
+        "wheelhouse_path": "/shared/env/wheels"
+      },
+      "required_inputs": [
+        "base_image",
+        "base_image_digest",
+        "container_cuda_version",
+        "driver_version",
+        "framework_version",
+        "git_commit",
+        "gpu_architecture",
+        "gpu_type",
+        "python_version",
+        "training_image_digest",
+        "uv_version"
+      ]
+    }
+  },
+  "not_run": [
+    "training image build/push",
+    "training image CUDA kernel",
+    "target NCCL (one node or multiple nodes)",
+    "target framework training and checkpoint resume",
+    "real scheduler dispatch",
+    "nested interactive agent clients",
+    "shellcheck",
+    "hadolint"
+  ]
+}

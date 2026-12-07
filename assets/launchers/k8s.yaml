@@ -1,0 +1,70 @@
+apiVersion: kubeflow.org/v1
+kind: PyTorchJob
+metadata:
+  name: "@NAME@"
+  labels:
+    llm-run: "@NAME@"
+  namespace: "@NAMESPACE@"
+spec:
+  nprocPerNode: "@GPUS@"
+  runPolicy:
+    cleanPodPolicy: None
+    backoffLimit: 0
+    activeDeadlineSeconds: "@TIMEOUT@"
+  pytorchReplicaSpecs:
+    Master: &replica
+      replicas: 1
+      restartPolicy: Never
+      template:
+        metadata:
+          labels:
+            llm-run: "@NAME@"
+        spec:
+          automountServiceAccountToken: false
+          affinity:
+            nodeAffinity:
+              requiredDuringSchedulingIgnoredDuringExecution:
+                nodeSelectorTerms:
+                  - matchFields:
+                      - key: metadata.name
+                        operator: In
+                        values: ["@NODES@"]
+            podAntiAffinity:
+              requiredDuringSchedulingIgnoredDuringExecution:
+                - topologyKey: kubernetes.io/hostname
+                  labelSelector:
+                    matchLabels:
+                      llm-run: "@NAME@"
+          containers:
+            - name: pytorch
+              image: "@IMAGE@"
+              imagePullPolicy: IfNotPresent
+              command: ["@PYTHON@", "@NODE_SCRIPT@", "@STATE@"]
+              ports:
+                - name: pytorchjob-port
+                  containerPort: "@PORT@"
+              env:
+                - name: LLM_PHYSICAL_NODE
+                  valueFrom:
+                    fieldRef:
+                      fieldPath: spec.nodeName
+                - name: LLM_REPLICA_INDEX
+                  valueFrom:
+                    fieldRef:
+                      fieldPath: "metadata.labels['training.kubeflow.org/replica-index']"
+                - name: LLM_REPLICA_TYPE
+                  valueFrom:
+                    fieldRef:
+                      fieldPath: "metadata.labels['training.kubeflow.org/replica-type']"
+              resources:
+                requests: {"nvidia.com/gpu": "@GPUS@"}
+                limits: {"nvidia.com/gpu": "@GPUS@"}
+              volumeMounts:
+                - {name: shared, mountPath: "@PVC_PATH@"}
+                - {name: shm, mountPath: /dev/shm}
+          volumes:
+            - name: shared
+              persistentVolumeClaim: {claimName: "@PVC@"}
+            - name: shm
+              emptyDir: {medium: Memory, sizeLimit: "@SHM@"}
+    Worker: *replica

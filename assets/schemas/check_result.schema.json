@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "check_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "check_name": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "WARN",
+        "SKIP",
+        "NOT_RUN"
+      ]
+    },
+    "severity": {
+      "type": "string"
+    },
+    "required": {
+      "type": "boolean"
+    },
+    "node": {
+      "type": "string"
+    },
+    "expected": {},
+    "observed": {},
+    "reason": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array"
+    },
+    "remediation": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "check_id",
+    "check_name",
+    "status",
+    "severity",
+    "required",
+    "node",
+    "expected",
+    "observed",
+    "reason",
+    "evidence",
+    "remediation",
+    "timestamp"
+  ]
+}

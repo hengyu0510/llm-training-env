@@ -1,0 +1,51 @@
+{
+  "hostname": "node-a",
+  "gpus": [
+    {
+      "uuid": "fixture-gpu-a",
+      "name": "fixture-GPU",
+      "compute_cap": "8.0",
+      "driver_version": "fixture-driver"
+    }
+  ],
+  "gpus_per_node": 1,
+  "gpu_type": "fixture-GPU",
+  "gpu_architecture": "8.0",
+  "driver_version": "fixture-driver",
+  "gpu_health": "Uncorrectable: 0",
+  "pyxis": "--container-image",
+  "rdma": [
+    {
+      "device": "mlx5_1",
+      "port": 1,
+      "state": "4: ACTIVE",
+      "link_layer": "Ethernet",
+      "rate": "fixture rate"
+    }
+  ],
+  "rdma_device_nodes": "uverbs0",
+  "modules": [],
+  "nics": [
+    {
+      "name": "eth0",
+      "state": "up"
+    }
+  ],
+  "storage": {
+    "dataset_path": {
+      "path": "/fixture/data",
+      "exists": true,
+      "readable": true
+    },
+    "checkpoint_path": {
+      "path": "/fixture/ckpt",
+      "exists": true,
+      "writable": true
+    },
+    "log_path": {
+      "path": "/fixture/log",
+      "exists": true,
+      "writable": true
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "packages"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "package_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "package_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "wheel_filename": {
+            "type": "string",
+            "minLength": 1
+          },
+          "python_abi": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pytorch_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cuda_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "compiler_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_commit": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-fA-F0-9]{40,64}$"
+          },
+          "source_hash": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "wheel_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "target_gpu_architectures": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "build_flags": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required_ops": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "build_status": {
+            "enum": [
+              "built"
+            ]
+          }
+        },
+        "required": [
+          "package_name",
+          "package_version",
+          "source_url",
+          "wheel_filename",
+          "python_abi",
+          "pytorch_version",
+          "cuda_version",
+          "compiler_version",
+          "source_commit",
+          "source_hash",
+          "wheel_sha256",
+          "target_gpu_architectures",
+          "build_flags",
+          "required_ops",
+          "build_status"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

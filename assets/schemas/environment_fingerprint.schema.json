@@ -1,0 +1,159 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "base_image_digest": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "training_image_digest": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "os_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "python_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "python_executable": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "pytorch_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cuda_runtime_version": {
+      "type": [
+        "number",
+        "string",
+        "null"
+      ]
+    },
+    "pytorch_cuda_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "nccl_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "compiler_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "driver_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "framework_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "heavy_deps_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "uv_lock_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "protected_deps_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gpu_architecture": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "network_backend": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "relevant_env_vars": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "software_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "hardware_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "experiment_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "environment_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "base_image_digest",
+    "training_image_digest",
+    "os_version",
+    "python_version",
+    "python_executable",
+    "pytorch_version",
+    "cuda_runtime_version",
+    "pytorch_cuda_version",
+    "nccl_version",
+    "compiler_version",
+    "driver_version",
+    "framework_version",
+    "heavy_deps_hash",
+    "uv_lock_hash",
+    "protected_deps_hash",
+    "gpu_architecture",
+    "network_backend",
+    "relevant_env_vars",
+    "software_hash",
+    "hardware_hash",
+    "experiment_hash",
+    "environment_hash"
+  ]
+}

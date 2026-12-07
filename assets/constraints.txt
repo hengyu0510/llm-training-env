@@ -1,0 +1,3 @@
+# Populate with observed protected pins using check_dependencies.py snapshot.
+# Copy those pins into [tool.uv].constraint-dependencies BEFORE uv lock.
+# An empty application profile has no runtime dependency requirements.

@@ -1,0 +1,264 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "job_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "git_commit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "git_dirty": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "git_diff_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_snapshot_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "base_image_digest": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "training_image_digest": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "environment_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "driver_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cuda_version": {
+      "type": [
+        "integer",
+        "string",
+        "null"
+      ]
+    },
+    "pytorch_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "nccl_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "framework_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "uv_lock_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "heavy_deps_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hostname_list": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "gpu_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "num_nodes": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "gpus_per_node": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "world_size": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "parallel_framework": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "parallelism_config": {
+      "type": "object"
+    },
+    "optimizer_config": {
+      "type": "object"
+    },
+    "precision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "training_config_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "config_snapshot_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dataset_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dataset_manifest_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "seed": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "checkpoint_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "log_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "start_time": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "end_time": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "exit_code": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "validation_report_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "run_status": {
+      "enum": [
+        "STARTED",
+        "SUCCEEDED",
+        "CANCELLED",
+        "FAILED"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "job_id",
+    "git_commit",
+    "git_dirty",
+    "git_diff_hash",
+    "source_snapshot_path",
+    "base_image_digest",
+    "training_image_digest",
+    "environment_hash",
+    "driver_version",
+    "cuda_version",
+    "pytorch_version",
+    "nccl_version",
+    "framework_version",
+    "uv_lock_hash",
+    "heavy_deps_hash",
+    "hostname_list",
+    "gpu_type",
+    "num_nodes",
+    "gpus_per_node",
+    "world_size",
+    "parallel_framework",
+    "parallelism_config",
+    "optimizer_config",
+    "precision",
+    "training_config_hash",
+    "config_snapshot_path",
+    "dataset_version",
+    "dataset_manifest_hash",
+    "seed",
+    "checkpoint_path",
+    "log_path",
+    "start_time",
+    "end_time",
+    "exit_code",
+    "validation_report_path",
+    "run_status"
+  ]
+}

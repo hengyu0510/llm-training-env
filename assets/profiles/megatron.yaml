@@ -1,0 +1,8 @@
+parallel_framework: megatron
+parallelism_config:
+  tensor_parallel_size: 2
+  pipeline_parallel_size: 2
+  data_parallel_size: 4
+framework_probe: examples/experiment.py
+heavy_deps:
+- megatron-core

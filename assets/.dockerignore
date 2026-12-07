@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!.dockerignore
+!tool/
+!tool/*.py
+!manifest/
+!manifest/*.json
+!manifest/uv.lock
+!manifest/pyproject.toml
+!manifest/heavy-deps.lock
+!artifacts/
+!artifacts/*.whl

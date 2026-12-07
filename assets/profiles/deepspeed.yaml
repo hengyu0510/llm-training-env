@@ -1,0 +1,5 @@
+parallel_framework: deepspeed
+parallelism_config:
+  zero_stage: 2
+heavy_deps:
+- deepspeed

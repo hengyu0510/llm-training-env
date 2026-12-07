@@ -1,0 +1,882 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "project_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "project_root": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "training_entrypoint": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "git_commit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "framework_version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "python_version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "output_dir": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "gpu_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "gpu_architecture": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "memory_per_node": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "gpu_memory": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "driver_version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "host_cuda_toolkit_version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "container_cuda_version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "nic_link_speed": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "bandwidth_baseline_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "base_image": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "training_image": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "container_registry": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "build_cache_dir": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "uv_version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "uv_lock_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "heavy_deps_lock_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "wheelhouse_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "jit_cache_dir": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "partition": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "account": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "queue": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "namespace": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "container_integration": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "master_addr": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "rendezvous_backend": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "rendezvous_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "walltime": {
+      "anyOf": [
+        {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        {
+          "type": "integer",
+          "minimum": 1
+        }
+      ]
+    },
+    "dataset_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "checkpoint_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "log_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "local_scratch": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "uv_cache_dir": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "hf_cache_dir": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "torch_extensions_dir": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "triton_cache_dir": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "pvc_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "rdma_resource_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "gang_scheduler": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "training_python": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "apptainer_image": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "nccl_version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "k8s_shm_size": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "framework_probe": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "target_probe": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "nccl_tests_dir": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "pvc_mount_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "dataset_version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "source_snapshot_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "dataset_manifest_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "compatibility_review": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "num_nodes": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "gpus_per_node": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "cpu_cores_per_node": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "num_network_rails": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "collective_timeout_seconds": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "max_test_nodes": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "max_test_gpus": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "test_timeout_seconds": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "rendezvous_timeout_seconds": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "omp_num_threads": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "validation_max_age_seconds": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "master_port": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 65535
+    },
+    "max_restarts": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "seed": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "shared_storage": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "gpudirect_rdma": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "allow_runtime_jit": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "strict_mode": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "allow_job_submission": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "allow_network_access": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "allow_image_build": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "allow_image_push": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "debug_nccl": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "training_args": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "node_list": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "rdma_devices": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "socket_interfaces": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "python_deps": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "heavy_deps": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "protected_deps": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "system_deps": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required_checks": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "optional_checks": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "rdma_ports": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "kernel_probes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "build_args": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "parallelism_config": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "optimizer_config": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "docker_gpu_devices": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "expected_bandwidth": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "base_image_digest": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "training_image_digest": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "apptainer_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "uv_wheel_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "parallel_framework": {
+      "enum": [
+        "native",
+        "fsdp",
+        "fsdp2",
+        "deepspeed",
+        "megatron",
+        null
+      ]
+    },
+    "network_backend": {
+      "enum": [
+        "ib",
+        "roce",
+        "tcp",
+        "auto",
+        null
+      ]
+    },
+    "rdma_implementation": {
+      "enum": [
+        "peermem",
+        "dmabuf",
+        "auto",
+        "disabled",
+        null
+      ]
+    },
+    "scheduler": {
+      "enum": [
+        "local",
+        "slurm",
+        "k8s",
+        "ssh",
+        null
+      ]
+    },
+    "container_runtime": {
+      "enum": [
+        "docker",
+        "enroot",
+        "apptainer",
+        "kubernetes",
+        null
+      ]
+    },
+    "target_platform": {
+      "enum": [
+        "linux/amd64",
+        "linux/arm64",
+        null
+      ]
+    },
+    "validation_level": {
+      "enum": [
+        "L0",
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        null
+      ]
+    },
+    "slurm_layout": {
+      "enum": [
+        "per_node",
+        "per_gpu",
+        null
+      ]
+    },
+    "precision": {
+      "enum": [
+        "fp32",
+        "fp16",
+        "bf16",
+        null
+      ]
+    },
+    "runtime_image_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "runtime_image_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "runtime_image_source_digest": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "port_attempts": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16
+    },
+    "jit_warmup_probe": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "operator_deployment": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false
+}
